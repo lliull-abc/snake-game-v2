@@ -1,0 +1,23 @@
+{
+  "description": "贪吃蛇小程序（圆盘摇杆版）",
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "folder",
+        "value": ".workbuddy"
+      }
+    ],
+    "include": []
+  },
+  "setting": {
+    "bundle": false,
+    "es6": true,
+    "minified": true,
+    "postcss": true,
+    "urlCheck": true
+  },
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "snake-game-v2",
+  "miniprogramRoot": "./"
+}

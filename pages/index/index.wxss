@@ -1,0 +1,353 @@
+page {
+    min-height: 100%;
+    background: #f6f8fb;
+    color: #0f172a;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+.page {
+    box-sizing: border-box;
+    display: flex;
+    min-height: 100vh;
+    padding: 32rpx 32rpx 56rpx;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-title {
+    font-size: 44rpx;
+    font-weight: 700;
+    letter-spacing: 1rpx;
+}
+
+.brand-sub {
+    margin-top: 8rpx;
+    color: #94a3b8;
+    font-size: 20rpx;
+    font-weight: 600;
+    letter-spacing: 3rpx;
+}
+
+.stats {
+    display: flex;
+}
+
+.stat {
+    display: flex;
+    min-width: 108rpx;
+    padding: 12rpx 20rpx;
+    align-items: center;
+    border: 2rpx solid #e8edf5;
+    border-radius: 18rpx;
+    margin-left: 16rpx;
+    background: #ffffff;
+    flex-direction: column;
+}
+
+.stat-label {
+    color: #94a3b8;
+    font-size: 20rpx;
+}
+
+.stat-value {
+    margin-top: 4rpx;
+    color: #10b981;
+    font-size: 38rpx;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.stat-best {
+    color: #0f172a;
+}
+
+.board-card {
+    box-sizing: border-box;
+    padding: 20rpx;
+    border: 2rpx solid #e8edf5;
+    border-radius: 32rpx;
+    margin-top: 28rpx;
+    background: #ffffff;
+    box-shadow: 0 16rpx 48rpx rgba(15, 23, 42, 0.06);
+}
+
+.board-wrap {
+    position: relative;
+    width: 560rpx;
+    height: 560rpx;
+    border-radius: 22rpx;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.board {
+    display: block;
+    width: 560rpx;
+    height: 560rpx;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel {
+    display: flex;
+    width: 440rpx;
+    padding: 40rpx 32rpx;
+    align-items: center;
+    border: 2rpx solid rgba(15, 23, 42, 0.06);
+    border-radius: 28rpx;
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 20rpx 60rpx rgba(15, 23, 42, 0.12);
+    flex-direction: column;
+    text-align: center;
+}
+
+.panel-title {
+    font-size: 38rpx;
+    font-weight: 700;
+}
+
+.panel-desc {
+    margin-top: 12rpx;
+    color: #64748b;
+    font-size: 24rpx;
+    line-height: 1.6;
+}
+
+.panel-badge {
+    padding: 6rpx 18rpx;
+    border-radius: 999rpx;
+    margin-top: 16rpx;
+    background: #ecfdf5;
+    color: #059669;
+    font-size: 22rpx;
+    font-weight: 600;
+}
+
+.chips {
+    display: flex;
+    margin-top: 24rpx;
+}
+
+.chip {
+    padding: 12rpx 26rpx;
+    border: 2rpx solid #e2e8f0;
+    border-radius: 999rpx;
+    margin: 0 8rpx;
+    color: #475569;
+    font-size: 24rpx;
+}
+
+.chip-active {
+    border-color: #10b981;
+    background: #ecfdf5;
+    color: #047857;
+    font-weight: 600;
+}
+
+.panel-button {
+    width: 100%;
+    padding: 22rpx 0;
+    border-radius: 18rpx;
+    margin-top: 28rpx;
+    background: #10b981;
+    color: #ffffff;
+    font-size: 28rpx;
+    font-weight: 600;
+}
+
+.panel-button-hover {
+    background: #059669;
+}
+
+.panel-link {
+    padding: 16rpx 0 4rpx;
+    color: #94a3b8;
+    font-size: 24rpx;
+}
+
+.board-footer {
+    display: flex;
+    padding: 18rpx 8rpx 4rpx;
+    align-items: center;
+}
+
+.status-dot {
+    width: 12rpx;
+    height: 12rpx;
+    border-radius: 50%;
+    background: #cbd5e1;
+}
+
+.status-dot-live {
+    background: #10b981;
+}
+
+.status-text {
+    margin-left: 10rpx;
+    color: #94a3b8;
+    font-size: 22rpx;
+}
+
+.status-divider {
+    margin: 0 10rpx;
+    color: #cbd5e1;
+    font-size: 22rpx;
+}
+
+.controls {
+    display: flex;
+    margin-top: 22rpx;
+    align-items: center;
+}
+
+.dial-col {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.dial-label {
+    margin-bottom: 10rpx;
+    color: #94a3b8;
+    font-size: 20rpx;
+    letter-spacing: 1rpx;
+}
+
+.dial {
+    position: relative;
+    display: flex;
+    width: 280rpx;
+    height: 280rpx;
+    align-items: center;
+    border: 2rpx solid #e8edf5;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 12rpx 32rpx rgba(15, 23, 42, 0.06), inset 0 0 0 16rpx #f8fafc;
+    flex-shrink: 0;
+    justify-content: center;
+}
+
+.dial-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 196rpx;
+    height: 196rpx;
+    border: 2rpx dashed #e2e8f0;
+    border-radius: 50%;
+    margin-top: -98rpx;
+    margin-left: -98rpx;
+}
+
+.dial-tick {
+    position: absolute;
+    color: #cbd5e1;
+    font-size: 22rpx;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.dial-tick-up {
+    top: 12rpx;
+    left: 50%;
+    margin-left: -11rpx;
+}
+
+.dial-tick-down {
+    bottom: 12rpx;
+    left: 50%;
+    margin-left: -11rpx;
+}
+
+.dial-tick-left {
+    top: 50%;
+    left: 16rpx;
+    margin-top: -11rpx;
+}
+
+.dial-tick-right {
+    top: 50%;
+    right: 16rpx;
+    margin-top: -11rpx;
+}
+
+.dial-knob {
+    display: flex;
+    width: 104rpx;
+    height: 104rpx;
+    align-items: center;
+    border-radius: 50%;
+    background: #0f172a;
+    box-shadow: 0 10rpx 24rpx rgba(15, 23, 42, 0.28);
+    justify-content: center;
+    transition: transform 0.18s ease-out;
+}
+
+.dial-knob-dragging {
+    background: #10b981;
+    transition: none;
+}
+
+.dial-knob-dot {
+    width: 22rpx;
+    height: 22rpx;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.side {
+    display: flex;
+    height: 280rpx;
+    margin-left: 24rpx;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.side-button {
+    padding: 38rpx 0;
+    border-radius: 22rpx;
+    background: #0f172a;
+    color: #ffffff;
+    font-size: 28rpx;
+    font-weight: 600;
+    text-align: center;
+}
+
+.side-button-hover {
+    opacity: 0.85;
+}
+
+.side-button-ghost {
+    border: 2rpx solid #e2e8f0;
+    margin-top: 20rpx;
+    background: #ffffff;
+    color: #475569;
+}
+
+.version-tag {
+    display: block;
+    margin-top: 16rpx;
+    color: #cbd5e1;
+    font-size: 20rpx;
+    text-align: center;
+}
